@@ -1,6 +1,6 @@
 Shortcuts for iTerm 2
 
-**Tab navigation**
+**Tab navigation**  
 open new tab Cmd + t
 next tab Cmd + Shift + ]
 previous tab Cmd + Shift + [
